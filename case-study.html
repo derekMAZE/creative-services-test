@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trupanion — Case Study · Maze</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Case study nav variant */
+    .nav--cs .nav__left {
+      display: flex;
+    }
+    .nav--cs .nav__left .nav__link { font-size: 11px; }
+    .nav--cs .nav__left-label {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--black);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     MOBILE MENU
+     ============================================================ -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu__header">
+    <div class="mobile-menu__logo">
+      <img src="https://www.figma.com/api/mcp/asset/1ead3684-450f-4cf7-8a8d-d7051f9dc4e8" alt="Maze" />
+    </div>
+    <div class="mobile-menu__close" id="menuClose">✕</div>
+  </div>
+  <nav class="mobile-menu__links">
+    <a href="index.html">Home</a>
+    <a href="index.html#capabilities">Capabilities</a>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</div>
+
+<!-- ============================================================
+     NAVIGATION (Case Study variant)
+     ============================================================ -->
+<header class="nav nav--cs" id="nav">
+  <div class="nav__left">
+    <span class="nav__left-label">Est. 2026</span>
+  </div>
+
+  <div class="nav__logo" onclick="window.location.href='index.html'">
+    <img src="https://www.figma.com/api/mcp/asset/1ead3684-450f-4cf7-8a8d-d7051f9dc4e8" alt="Maze" />
+  </div>
+
+  <div class="nav__hamburger" id="hamburger" onclick="openMenu()">
+    <span></span><span></span>
+  </div>
+
+  <div class="nav__right">New York, NY</div>
+</header>
+
+<!-- ============================================================
+     PROJECT HERO
+     ============================================================ -->
+<div class="cs-hero">
+  <!-- Replace with actual project hero image -->
+  <div class="cs-hero__placeholder">TRUPANION PROJECT HERO IMAGE</div>
+</div>
+
+<!-- ============================================================
+     CTA BAR
+     ============================================================ -->
+<div class="cs-cta-bar">
+  <div class="cs-cta-meta">
+    Index — 01<br>Creative &amp; Perf.
+  </div>
+  <div style="font-family:var(--font-sans);font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--black);">
+    Status: Open For New Projects
+  </div>
+  <a href="index.html#contact" class="btn">
+    Get a Custom Proposal
+    <img src="https://www.figma.com/api/mcp/asset/96471bbd-2d7a-444d-bb96-02690a0853ea" alt="→" />
+  </a>
+</div>
+
+<!-- ============================================================
+     DELIVERY SECTION
+     ============================================================ -->
+<section class="cs-section" id="delivery">
+  <div class="cs-section__label-row">
+    <div class="cs-section__label-dot"></div>
+    <span class="cs-section__label-text">Services</span>
+  </div>
+  <h2 class="cs-section__title">Delivery</h2>
+
+  <div class="delivery-rows">
+
+    <div class="delivery-row">
+      <div class="delivery-row__left">
+        <div class="delivery-row__num">01</div>
+        <div class="delivery-row__name">CRO Landing Pages</div>
+      </div>
+      <div class="delivery-row__right">
+        <p class="delivery-row__desc">High-converting landing pages designed to receive paid traffic and guide intent-high visitors toward signing up for Trupanion's pet insurance.</p>
+        <div class="solution-row__tags">
+          <span class="tag">Conversion-focused Layouts</span>
+          <span class="tag">A/B Testing Ready</span>
+          <span class="tag">Mobile-First</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="delivery-row">
+      <div class="delivery-row__left">
+        <div class="delivery-row__num">02</div>
+        <div class="delivery-row__name">AI Chatbot — Scout</div>
+      </div>
+      <div class="delivery-row__right">
+        <p class="delivery-row__desc">Scout is a custom AI-powered chatbot deployed across Trupanion's landing pages to handle objections, educate visitors, and guide decisions in real-time.</p>
+        <div class="solution-row__tags">
+          <span class="tag">Custom AI Integration</span>
+          <span class="tag">Objection Handling</span>
+          <span class="tag">Lead Qualification</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="delivery-row">
+      <div class="delivery-row__left">
+        <div class="delivery-row__num">03</div>
+        <div class="delivery-row__name">Paid Media Strategy</div>
+      </div>
+      <div class="delivery-row__right">
+        <p class="delivery-row__desc">Full-funnel paid media across Meta and Google — creative strategy, ad production, and performance optimization aligned to Trupanion's acquisition goals.</p>
+        <div class="solution-row__tags">
+          <span class="tag">Meta Ads</span>
+          <span class="tag">Google Ads</span>
+          <span class="tag">Creative Strategy</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     DELIVERABLE DETAILS
+     ============================================================ -->
+
+<!-- 01: CRO Deliverables -->
+<div class="deliverable" id="cro-deliverables">
+  <div class="deliverable__header">
+    <div class="deliverable__left">
+      <div class="deliverable__num">01</div>
+      <div class="deliverable__name">CRO Deliverables</div>
+    </div>
+    <div style="display:flex;gap:8px;opacity:.4;">
+      <span class="tag">Static Image Ads</span>
+      <span class="tag">Short-form Video Ads</span>
+      <span class="tag">Motion Graphics</span>
+    </div>
+  </div>
+  <div class="deliverable__body">
+    <div class="deliverable__copy">
+      <p>
+        Trupanion's previous landing pages were functional but not built to convert paid traffic. We redesigned three core landing pages from scratch — each tuned to a specific audience segment and ad angle.
+      </p>
+      <p>
+        Every layout was built A/B-testing-ready, with modular sections that could be swapped quickly as performance data came in. Mobile-first from day one, with Scout integrated above the fold on all variants.
+      </p>
+    </div>
+    <div class="deliverable__visual">
+      <div style="width:100%;height:100%;background:var(--bg-img-inner);display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;">CRO LANDING PAGE VISUAL</div>
+    </div>
+  </div>
+</div>
+
+<!-- 02: Scout Deliverables -->
+<div class="deliverable" id="scout-deliverables">
+  <div class="deliverable__header">
+    <div class="deliverable__left">
+      <div class="deliverable__num">02</div>
+      <div class="deliverable__name">Scout Deliverables</div>
+    </div>
+    <div style="display:flex;gap:8px;opacity:.4;">
+      <span class="tag">AI Chatbot</span>
+      <span class="tag">Custom Training</span>
+      <span class="tag">Deployment</span>
+    </div>
+  </div>
+  <div class="deliverable__body">
+    <div class="deliverable__copy">
+      <p>
+        Scout is a proprietary AI chatbot trained on Trupanion's product, FAQs, and objection library. It appears on landing pages and fields the questions that normally cause drop-off — coverage details, cost breakdowns, waiting periods.
+      </p>
+      <p>
+        The result is a conversational layer that handles objections at scale, 24/7, without increasing support overhead. Scout is designed to feel human without pretending to be one.
+      </p>
+    </div>
+    <div>
+      <div class="deliverable__gallery">
+        <div class="deliverable__gallery-img" style="display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:10px;color:var(--muted);text-align:center;padding:8px;">SCOUT STATE 01</div>
+        <div class="deliverable__gallery-img" style="display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:10px;color:var(--muted);text-align:center;padding:8px;">SCOUT STATE 02</div>
+        <div class="deliverable__gallery-img" style="display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:10px;color:var(--muted);text-align:center;padding:8px;">SCOUT STATE 03</div>
+        <div class="deliverable__gallery-img" style="display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:10px;color:var(--muted);text-align:center;padding:8px;">SCOUT STATE 04</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 03: Paid Media Deliverables -->
+<div class="deliverable" id="paid-media-deliverables">
+  <div class="deliverable__header">
+    <div class="deliverable__left">
+      <div class="deliverable__num">03</div>
+      <div class="deliverable__name">Paid Media Deliverables</div>
+    </div>
+    <div style="display:flex;gap:8px;opacity:.4;">
+      <span class="tag">Static Image Ads</span>
+      <span class="tag">Short-form Video Ads</span>
+      <span class="tag">Motion Graphics</span>
+    </div>
+  </div>
+  <div class="deliverable__body">
+    <div class="deliverable__copy">
+      <p>
+        We produced a full suite of paid creative assets across static, video, and motion — each variant mapped to a specific audience signal and funnel stage.
+      </p>
+      <p>
+        Creative was built for velocity: rapid iteration on hooks, formats, and angles so Trupanion's media team could test fast and scale what worked.
+      </p>
+    </div>
+    <div class="deliverable__visual">
+      <div style="width:100%;height:100%;background:var(--bg-img-inner);display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;">PAID MEDIA CREATIVE VISUAL</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     CONTACT + FOOTER
+     ============================================================ -->
+<section class="contact-footer" id="contact">
+
+  <div class="contact__form-col">
+    <h2 class="contact__heading">Built for<br>Your Needs</h2>
+    <p class="contact__sub">No two brands have the exact same bottlenecks. We don't force you into rigid tiers. Our strategy team will audit your setup and build a bespoke service package tailored to your goals.</p>
+
+    <p class="contact__label">What services are you interested in?</p>
+    <div class="contact__tags">
+      <span class="contact-tag" onclick="toggleTag(this)">Email Marketing</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Paid Media Ads</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Landing Page Designs</span>
+      <span class="contact-tag" onclick="toggleTag(this)">CRO Services</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Website Redesign</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Social Ad Creative</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Creative Assets</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Email Flows</span>
+    </div>
+
+    <div class="contact__fields">
+      <div class="contact__field">
+        <input type="email" placeholder="Provide your email →" />
+      </div>
+      <div class="contact__field">
+        <textarea placeholder="Type your message →" rows="6"></textarea>
+      </div>
+    </div>
+
+    <button class="btn" onclick="submitForm()">
+      Submit Form
+      <img src="https://www.figma.com/api/mcp/asset/050602e9-d5f6-4aa3-8dba-803854dbbdd1" alt="→" />
+    </button>
+  </div>
+
+  <div class="footer-side">
+    <div class="footer-index-row">
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+    </div>
+    <div class="footer-index-row">
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+    </div>
+    <div class="footer-index-row">
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+    </div>
+  </div>
+
+</section>
+
+<script>
+function openMenu() {
+  document.getElementById('mobileMenu').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeMenu() {
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('menuClose').addEventListener('click', closeMenu);
+
+function toggleTag(el) {
+  el.classList.toggle('selected');
+}
+
+function submitForm() {
+  alert('Form submitted! (Connect to your backend or Formspree to handle submissions.)');
+}
+</script>
+
+</body>
+</html>

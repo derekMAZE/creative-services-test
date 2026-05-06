@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maze — Creative & Performance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     MOBILE OVERLAY MENU
+     ============================================================ -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu__header">
+    <div class="mobile-menu__logo">
+      <img src="https://www.figma.com/api/mcp/asset/1ead3684-450f-4cf7-8a8d-d7051f9dc4e8" alt="Maze" />
+    </div>
+    <div class="mobile-menu__close" id="menuClose">✕</div>
+  </div>
+  <nav class="mobile-menu__links">
+    <a onclick="scrollToSection('work');closeMenu()">Work</a>
+    <a onclick="scrollToSection('capabilities');closeMenu()">Capabilities</a>
+    <a onclick="scrollToSection('contact');closeMenu()">Contact</a>
+    <a href="case-study.html">Case Studies</a>
+  </nav>
+</div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<header class="nav" id="nav">
+  <div class="nav__left">
+    <span class="nav__link" onclick="scrollToSection('work')">Work</span>
+    <span class="nav__link" onclick="scrollToSection('capabilities')">Capabilities</span>
+    <span class="nav__link" onclick="scrollToSection('contact')">Contact</span>
+  </div>
+
+  <div class="nav__logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <img src="https://www.figma.com/api/mcp/asset/1ead3684-450f-4cf7-8a8d-d7051f9dc4e8" alt="Maze" />
+  </div>
+
+  <!-- Mobile hamburger -->
+  <div class="nav__hamburger" id="hamburger" onclick="openMenu()">
+    <span></span><span></span>
+  </div>
+
+  <div class="nav__right">New York, NY</div>
+</header>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero">
+  <div class="hero__meta">
+    <span>Index — 01<br>Creative &amp; Perf.</span>
+    <span style="text-align:right">Status: Open<br>For New Projects</span>
+  </div>
+
+  <div class="hero__stage">
+    <div class="hero__words">
+      <span class="we">We</span>
+      <span class="design">Design</span>
+    </div>
+
+    <div class="hero__images">
+      <!-- Wide landscape -->
+      <div class="hero__img hero__img--wide">
+        <img src="https://www.figma.com/api/mcp/asset/712c63b5-898a-4105-b4fa-4e6090596342" alt="Crown Affair campaign" />
+      </div>
+      <!-- Tall portrait A -->
+      <div class="hero__img hero__img--portrait-a">
+        <img src="https://www.figma.com/api/mcp/asset/a553a56d-3a1c-494c-bdc8-d24af4d382b2" alt="BFCM campaign" />
+      </div>
+      <!-- Tall portrait B -->
+      <div class="hero__img hero__img--portrait-b">
+        <img src="https://www.figma.com/api/mcp/asset/be54e186-4472-4e4f-bfbe-8a3a15e4f2de" alt="Client work" />
+      </div>
+    </div>
+
+    <div class="hero__words">
+      <span class="performance">Performance.</span>
+    </div>
+  </div>
+
+  <div class="hero__bottom">
+    <p class="hero__desc">
+      We design, build, and optimize the digital experiences that scale e-commerce brands. From scroll-stopping social ads to high-converting Shopify storefronts.
+    </p>
+    <a href="#contact" class="btn">
+      Get a Custom Proposal
+      <img src="https://www.figma.com/api/mcp/asset/96471bbd-2d7a-444d-bb96-02690a0853ea" alt="→" />
+    </a>
+  </div>
+</section>
+
+<!-- ============================================================
+     CREATIVE SOLUTIONS
+     ============================================================ -->
+<section class="solutions" id="capabilities">
+
+  <!-- Single floating hover image — positioned fixed in the right gutter,
+       shown/hidden by JS on row mouseenter/mouseleave -->
+  <div class="solution-hover-img" id="solutionHoverImg">
+    <!-- src set by JS; drop your image URLs into the solutionImages array in <script> -->
+  </div>
+
+  <div class="solutions__inner">
+
+    <!-- Service rows -->
+    <div class="solutions__rows">
+
+      <div class="solution-row" data-row="0">
+        <div class="solution-row__left">
+          <div class="solution-row__num">01</div>
+          <div class="solution-row__name">Social Media Ad Design</div>
+        </div>
+        <div class="solution-row__right">
+          <p class="solution-row__desc">Ad creatives engineered for platforms like Instagram, Facebook, and TikTok.</p>
+          <div class="solution-row__tags">
+            <span class="tag">Static Image Ads</span>
+            <span class="tag">Short-form Video Ads</span>
+            <span class="tag">Motion Graphics</span>
+          </div>
+        </div>
+        <!-- Mobile always-visible image; add <img> inside when you have the asset -->
+        <div class="solution-row__mobile-img"></div>
+      </div>
+
+      <div class="solution-row" data-row="1">
+        <div class="solution-row__left">
+          <div class="solution-row__num">02</div>
+          <div class="solution-row__name">Landing Page Design</div>
+        </div>
+        <div class="solution-row__right">
+          <p class="solution-row__desc">Standalone destinations designed specifically to receive your ad traffic and turn clicks into customers.</p>
+          <div class="solution-row__tags">
+            <span class="tag">Conversion-focused Layouts</span>
+            <span class="tag">A/B Testing Ready</span>
+            <span class="tag">Mobile-First Design</span>
+          </div>
+        </div>
+        <div class="solution-row__mobile-img"></div>
+      </div>
+
+      <div class="solution-row" data-row="2">
+        <div class="solution-row__left">
+          <div class="solution-row__num">03</div>
+          <div class="solution-row__name">Website Redesigns</div>
+        </div>
+        <div class="solution-row__right">
+          <p class="solution-row__desc">A complete visual overhaul of your storefront to increase baseline performance.</p>
+          <div class="solution-row__tags">
+            <span class="tag">New Layouts &amp; Components</span>
+            <span class="tag">Fresh Typography &amp; Colors</span>
+            <span class="tag">Comprehensive Asset Implementation</span>
+          </div>
+        </div>
+        <div class="solution-row__mobile-img"></div>
+      </div>
+
+      <div class="solution-row" data-row="3">
+        <div class="solution-row__left">
+          <div class="solution-row__num">04</div>
+          <div class="solution-row__name">Creative Asset Sourcing</div>
+        </div>
+        <div class="solution-row__right">
+          <p class="solution-row__desc">Supplying the visual fuel your brand needs across all touchpoints.</p>
+          <div class="solution-row__tags">
+            <span class="tag">Lifestyle Photography</span>
+            <span class="tag">Studio Product Shots</span>
+            <span class="tag">Influencer/UGC Content</span>
+            <span class="tag">AI-Generated Assets</span>
+          </div>
+        </div>
+        <div class="solution-row__mobile-img"></div>
+      </div>
+
+      <div class="solution-row" data-row="4">
+        <div class="solution-row__left">
+          <div class="solution-row__num">05</div>
+          <div class="solution-row__name">Emails</div>
+        </div>
+        <div class="solution-row__right">
+          <p class="solution-row__desc">Intentionally designed email flows that address key objections, educate, and inspire action.</p>
+          <div class="solution-row__tags">
+            <span class="tag">Welcome Series</span>
+            <span class="tag">Abandoned Cart Flows</span>
+            <span class="tag">Campaign Designs</span>
+          </div>
+        </div>
+        <div class="solution-row__mobile-img"></div>
+      </div>
+
+    </div>
+
+    <!-- Section heading — sticky right column on desktop -->
+    <div class="solutions__heading">
+      <div class="solutions__label">
+        <span class="solutions__dot"></span>
+        <span class="solutions__label-text">Services</span>
+      </div>
+      <div class="solutions__title">Creative<br>Solutions</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     CLIENT WORK — full-bleed, one project at a time
+     ============================================================ -->
+<section id="work">
+
+  <!-- ── DESKTOP COMPONENT ── -->
+  <div class="cw-card" id="cwDesktop">
+
+    <!-- Full-bleed background image + dark overlay -->
+    <div class="cw-bg" id="cwBg">
+      <img id="cwBgImg" src="https://www.figma.com/api/mcp/asset/d07dc637-512b-4015-a20e-e73317e10f89" alt="" />
+      <div class="cw-bg__overlay"></div>
+    </div>
+
+    <!-- Inner 3-column layout -->
+    <div class="cw-inner">
+
+      <!-- LEFT: project selector list + tagline -->
+      <div class="cw-left">
+        <nav class="cw-selector" id="cwSelector">
+          <!-- rendered by JS -->
+        </nav>
+        <div class="cw-tagline">Proven<br>Performance</div>
+      </div>
+
+      <!-- CENTER: client name + description + CTA -->
+      <div class="cw-center">
+        <h2 class="cw-client-name" id="cwClientName">Crown Affair</h2>
+        <div class="cw-center__lower">
+          <p class="cw-desc" id="cwDesc">We don't just design solutions; our Shopify development team builds them. We create custom interventions that remove hesitation directly at the point of sale.</p>
+          <a class="cw-cta" id="cwCta" href="case-study.html">
+            See the full case study
+            <img src="https://www.figma.com/api/mcp/asset/1a858101-2c3c-4e56-9eaa-70f0771296f9" alt="→" />
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: impact card + feature list + preview image -->
+      <div class="cw-right">
+        <div class="cw-impact" id="cwImpact">
+          <span class="cw-impact__label">Impact</span>
+          <span class="cw-impact__value" id="cwImpactValue">+115% Increase in Revenue</span>
+        </div>
+        <div class="cw-right__lower">
+          <ul class="cw-features" id="cwFeatures">
+            <li>+ In-checkout Chatbots</li>
+            <li>+ Interactive Size/Color Comparison Apps</li>
+            <li>+ Custom Urgency &amp; Social Proof Banners</li>
+          </ul>
+          <div class="cw-preview" id="cwPreview"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── MOBILE COMPONENT ── -->
+  <div class="cw-mobile" id="cwMobile">
+
+    <!-- Horizontal scrolling title selector -->
+    <div class="cw-mobile-selector-wrap">
+      <div class="cw-mobile-selector" id="cwMobileSelector">
+        <!-- rendered by JS -->
+      </div>
+      <!-- progress indicators -->
+      <div class="cw-mobile-dots" id="cwMobileDots"></div>
+    </div>
+
+    <!-- Single active project card -->
+    <div class="cw-mobile-card" id="cwMobileCard">
+      <!-- rendered by JS -->
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ============================================================
+     ADDITIONAL SERVICES
+     ============================================================ -->
+<section class="services-section" id="additional-services">
+
+  <!-- Left: Creative Media Management -->
+  <div class="services-col">
+    <div class="services-col__header">
+      <div class="services-col__title">Creative media<br>management</div>
+      <div class="services-col__sub">Powered by our in-house Shopify Development Team.</div>
+    </div>
+    <p class="services-col__body">
+      We don't just design solutions; our Shopify development team builds them. We create custom interventions that remove hesitation directly at the point of sale.
+    </p>
+    <ul class="services-col__list">
+      <li>+ In-checkout Chatbots</li>
+      <li>+ Interactive Size/Color Comparison Apps</li>
+      <li>+ Custom Urgency &amp; Social Proof Banners</li>
+    </ul>
+    <div class="services-col__img-row">
+      <div class="services-col__img"></div>
+      <div class="services-col__img"></div>
+    </div>
+  </div>
+
+  <!-- Right: CRO -->
+  <div class="services-col">
+    <div class="services-col__header">
+      <div class="services-col__title">Conversion Rate<br>Optimization</div>
+      <div class="services-col__sub">Powered by our in-house Shopify Development Team.</div>
+    </div>
+    <div class="cro-cards">
+      <div class="cro-card">
+        <div class="cro-card__title">Friction Audits &amp; Funnel Optimization</div>
+        <div class="cro-card__img"></div>
+        <p class="cro-card__body">We audit your most critical user flows to find out where money is leaking. If your landing pages used to convert but now they don't, we find the bottleneck.</p>
+        <ul class="cro-card__list">
+          <li>+ Product Detail Page (PDP) Drop-offs</li>
+          <li>+ Checkout Abandonment Analysis</li>
+          <li>+ Landing Page Fatigue Solutions</li>
+        </ul>
+      </div>
+      <div class="cro-card">
+        <div class="cro-card__title">Custom E-Commerce Features</div>
+        <div class="cro-card__img"></div>
+        <p class="cro-card__body">We don't just design solutions; our Shopify development team builds them. Custom interventions that remove hesitation at the point of sale.</p>
+        <ul class="cro-card__list">
+          <li>+ In-checkout Chatbots</li>
+          <li>+ Interactive Size/Color Comparison Apps</li>
+          <li>+ Custom Urgency &amp; Social Proof Banners</li>
+        </ul>
+      </div>
+      <div class="cro-card">
+        <div class="cro-card__img"></div>
+        <div class="cro-card__title">Custom E-Commerce Features</div>
+        <ul class="cro-card__list">
+          <li>+ In-checkout Chatbots</li>
+          <li>+ Interactive Size/Color Comparison Apps</li>
+          <li>+ Custom Urgency &amp; Social Proof Banners</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============================================================
+     CONTACT + FOOTER
+     ============================================================ -->
+<section class="contact-footer" id="contact">
+
+  <!-- Contact form -->
+  <div class="contact__form-col">
+    <h2 class="contact__heading">Built for<br>Your Needs</h2>
+    <p class="contact__sub">No two brands have the exact same bottlenecks. We don't force you into rigid tiers. Our strategy team will audit your setup and build a bespoke service package tailored to your goals.</p>
+
+    <p class="contact__label">What services are you interested in?</p>
+    <div class="contact__tags">
+      <span class="contact-tag" onclick="toggleTag(this)">Email Marketing</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Paid Media Ads</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Landing Page Designs</span>
+      <span class="contact-tag" onclick="toggleTag(this)">CRO Services</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Website Redesign</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Social Ad Creative</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Creative Assets</span>
+      <span class="contact-tag" onclick="toggleTag(this)">Email Flows</span>
+    </div>
+
+    <div class="contact__fields">
+      <div class="contact__field">
+        <input type="email" placeholder="Provide your email →" />
+      </div>
+      <div class="contact__field">
+        <textarea placeholder="Type your message →" rows="6"></textarea>
+      </div>
+    </div>
+
+    <button class="btn" onclick="submitForm()">
+      Submit Form
+      <img src="https://www.figma.com/api/mcp/asset/050602e9-d5f6-4aa3-8dba-803854dbbdd1" alt="→" />
+    </button>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer-side">
+    <div class="footer-index-row">
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+    </div>
+    <div class="footer-index-row">
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+    </div>
+    <div class="footer-index-row">
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+      <div class="footer-index">Index — 01<br>Creative &amp; Perf.</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+/* ============================================================
+   SOLUTION IMAGES
+   One image per service row, shown on desktop hover.
+   ─ Drop your image URL into the matching slot below.
+   ─ On mobile these are always visible inside .solution-row__mobile-img
+   ============================================================ */
+const solutionImages = [
+  null,   // row 01 — Social Media Ad Design   → replace null with 'your-url-here'
+  null,   // row 02 — Landing Page Design
+  null,   // row 03 — Website Redesigns
+  null,   // row 04 — Creative Asset Sourcing
+  null,   // row 05 — Emails
+];
+
+/* ============================================================
+   PROJECT DATA
+   ─ bgImg:      full-bleed background image for the work card
+   ─ previewImg: tall right-side preview card image (299×614px slot)
+   ─ Drop your image URL into the matching field.
+   ─ null = styled placeholder is shown instead.
+   ============================================================ */
+const projects = [
+  {
+    name: 'Crown Affair',
+    desc: "A full creative suite for Crown Affair's holiday season — landing pages, paid social, and email campaigns built to convert.",
+    impact: '+115% Increase in Revenue',
+    features: ['+ Landing Pages', '+ Social Ad Creative', '+ Email Flows'],
+    bgImg: 'https://www.figma.com/api/mcp/asset/d07dc637-512b-4015-a20e-e73317e10f89',
+    previewImg: null,   // → replace with tall card preview image URL
+    caseStudy: 'case-study.html'
+  },
+  {
+    name: 'Ozlo Sleepbuds',
+    desc: "Launch creative for Ozlo's debut product — performance ad creative and a conversion-first landing page.",
+    impact: '+88% Click-through Rate',
+    features: ['+ Ad Creative', '+ Landing Page Design', '+ A/B Testing'],
+    bgImg: null,
+    previewImg: null,
+    caseStudy: 'case-study.html'
+  },
+  {
+    name: 'Solawave',
+    desc: "Scroll-stopping ad creative and email campaigns for Solawave's seasonal pushes across Meta and TikTok.",
+    impact: '+3.2x ROAS',
+    features: ['+ Static Image Ads', '+ Short-form Video', '+ Campaign Designs'],
+    bgImg: null,
+    previewImg: null,
+    caseStudy: 'case-study.html'
+  },
+  {
+    name: 'Emergency Assistance+',
+    desc: 'CRO-led redesign and paid media strategy for EA+ targeting high-intent audiences across digital channels.',
+    impact: '+42% Conversion Rate',
+    features: ['+ CRO Audit', '+ Landing Page Redesign', '+ Paid Media'],
+    bgImg: null,
+    previewImg: null,
+    caseStudy: 'case-study.html'
+  },
+  {
+    name: 'Solaray',
+    desc: "Complete creative refresh for Solaray's DTC Shopify store — new layouts, components, and a full email program.",
+    impact: '+67% Email Revenue',
+    features: ['+ Website Redesign', '+ Email Flows', '+ Asset Sourcing'],
+    bgImg: null,
+    previewImg: null,
+    caseStudy: 'case-study.html'
+  },
+  {
+    name: 'Function Health',
+    desc: "Ad creative and landing page optimization for Function Health's paid acquisition engine.",
+    impact: '+54% Lower CPA',
+    features: ['+ Ad Creative', '+ Landing Page CRO', '+ UGC Content'],
+    bgImg: null,
+    previewImg: null,
+    caseStudy: 'case-study.html'
+  },
+  {
+    name: 'Trupanion',
+    desc: "CRO landing pages, AI chatbot integration, and full-funnel paid media strategy for North America's leading pet insurer.",
+    impact: '+115% Increase in Revenue',
+    features: ['+ CRO Landing Pages', '+ AI Chatbot (Scout)', '+ Paid Media Strategy'],
+    bgImg: null,
+    previewImg: null,
+    caseStudy: 'case-study.html'
+  },
+  {
+    name: 'Naked Sundays',
+    desc: "UGC-forward creative strategy and social ad production for Naked Sundays' North American market expansion.",
+    impact: '+2.8x ROAS',
+    features: ['+ UGC Content', '+ Social Ads', '+ Influencer Creative'],
+    bgImg: null,
+    previewImg: null,
+    caseStudy: 'case-study.html'
+  }
+];
+
+let activeIdx = 0;
+const ARROW_IMG = 'https://www.figma.com/api/mcp/asset/1a858101-2c3c-4e56-9eaa-70f0771296f9';
+
+/* ============================================================
+   CREATIVE SOLUTIONS — hover image (desktop only)
+   ============================================================ */
+function initSolutionsHover() {
+  const floater = document.getElementById('solutionHoverImg');
+  const rows = document.querySelectorAll('.solution-row');
+  const isMobile = () => window.innerWidth <= 768;
+
+  rows.forEach((row) => {
+    const idx = parseInt(row.dataset.row, 10);
+    const imgSrc = solutionImages[idx];
+
+    /* Pre-populate mobile always-visible image */
+    const mobileSlot = row.querySelector('.solution-row__mobile-img');
+    if (mobileSlot && imgSrc) {
+      mobileSlot.innerHTML = `<img src="${imgSrc}" alt="" />`;
+    }
+
+    row.addEventListener('mouseenter', () => {
+      if (isMobile()) return;
+      if (imgSrc) {
+        floater.innerHTML = `<img src="${imgSrc}" alt="" />`;
+      } else {
+        floater.innerHTML = '';   /* show placeholder bg only */
+      }
+      floater.classList.add('is-visible');
+    });
+
+    row.addEventListener('mouseleave', () => {
+      floater.classList.remove('is-visible');
+    });
+  });
+}
+
+/* ============================================================
+   DESKTOP WORK CARD — build selector + switch active project
+   ============================================================ */
+function buildDesktopSelector() {
+  const sel = document.getElementById('cwSelector');
+  sel.innerHTML = projects.map((p, i) => `
+    <div class="cw-selector__item ${i === 0 ? 'is-active' : ''}"
+         data-idx="${i}"
+         onclick="switchProject(${i})">
+      ${p.name}
+    </div>
+  `).join('');
+}
+
+function switchProject(idx) {
+  activeIdx = idx;
+  const p = projects[idx];
+
+  /* Full-bleed background */
+  const bgImg = document.getElementById('cwBgImg');
+  if (p.bgImg) {
+    bgImg.src = p.bgImg;
+    bgImg.style.display = 'block';
+  } else {
+    bgImg.style.display = 'none';
+  }
+
+  /* Center column */
+  document.getElementById('cwClientName').textContent = p.name;
+  document.getElementById('cwDesc').textContent = p.desc;
+  document.getElementById('cwCta').href = p.caseStudy;
+
+  /* Impact card */
+  document.getElementById('cwImpactValue').textContent = p.impact;
+
+  /* Feature list */
+  document.getElementById('cwFeatures').innerHTML =
+    p.features.map(f => `<li>${f}</li>`).join('');
+
+  /* Right-side preview image */
+  const preview = document.getElementById('cwPreview');
+  if (p.previewImg) {
+    preview.innerHTML = `<img src="${p.previewImg}" alt="${p.name}" />`;
+  } else {
+    preview.innerHTML = '';   /* styled placeholder bg shows through */
+  }
+
+  /* Selector highlight */
+  document.querySelectorAll('.cw-selector__item').forEach((el, i) => {
+    el.classList.toggle('is-active', i === idx);
+  });
+
+  /* Keep mobile in sync */
+  syncMobileSelector(idx);
+}
+
+/* ============================================================
+   MOBILE WORK CARD
+   ============================================================ */
+function buildMobileSelector() {
+  const sel = document.getElementById('cwMobileSelector');
+  sel.innerHTML = projects.map((p, i) => `
+    <div class="cw-mobile-pill ${i === 0 ? 'is-active' : ''}"
+         data-idx="${i}"
+         onclick="switchProjectMobile(${i})">
+      ${p.name}
+    </div>
+  `).join('');
+
+  const dots = document.getElementById('cwMobileDots');
+  dots.innerHTML = projects.map((_, i) => `
+    <span class="cw-dot ${i === 0 ? 'is-active' : ''}"></span>
+  `).join('');
+}
+
+function switchProjectMobile(idx) {
+  activeIdx = idx;
+  const p = projects[idx];
+
+  document.querySelectorAll('.cw-mobile-pill').forEach((el, i) =>
+    el.classList.toggle('is-active', i === idx));
+  document.querySelectorAll('.cw-dot').forEach((el, i) =>
+    el.classList.toggle('is-active', i === idx));
+
+  const bgStyle = p.bgImg
+    ? `background-image:url('${p.bgImg}');background-size:cover;background-position:center;`
+    : `background:linear-gradient(135deg,#1a1a1a 0%,#2f2f2f 100%);`;
+
+  document.getElementById('cwMobileCard').innerHTML = `
+    <div class="cw-mobile-card__hero" style="${bgStyle}">
+      <div class="cw-mobile-card__overlay"></div>
+      <div class="cw-mobile-card__content">
+        <h2 class="cw-mobile-card__name">${p.name}</h2>
+        <p class="cw-mobile-card__desc">${p.desc}</p>
+        <div class="cw-mobile-card__impact">
+          <span class="cw-mobile-card__impact-label">Impact</span>
+          <span class="cw-mobile-card__impact-value">${p.impact}</span>
+        </div>
+        <a href="${p.caseStudy}" class="cw-mobile-card__cta">
+          See the full case study
+          <img src="${ARROW_IMG}" alt="→" />
+        </a>
+      </div>
+    </div>
+    <ul class="cw-mobile-card__features">
+      ${p.features.map(f => `<li>${f}</li>`).join('')}
+    </ul>
+  `;
+}
+
+function syncMobileSelector(idx) {
+  document.querySelectorAll('.cw-mobile-pill').forEach((el, i) =>
+    el.classList.toggle('is-active', i === idx));
+  document.querySelectorAll('.cw-dot').forEach((el, i) =>
+    el.classList.toggle('is-active', i === idx));
+  switchProjectMobile(idx);
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+function handleResize() {
+  const isMobile = window.innerWidth <= 768;
+  document.getElementById('cwDesktop').style.display = isMobile ? 'none' : 'flex';
+  document.getElementById('cwMobile').style.display  = isMobile ? 'block' : 'none';
+}
+window.addEventListener('resize', handleResize);
+
+/* ============================================================
+   INIT
+   ============================================================ */
+document.addEventListener('DOMContentLoaded', () => {
+  buildDesktopSelector();
+  buildMobileSelector();
+  switchProjectMobile(0);
+  initSolutionsHover();
+  handleResize();
+});
+
+/* ============================================================
+   NAV
+   ============================================================ */
+function openMenu() {
+  document.getElementById('mobileMenu').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeMenu() {
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('menuClose').addEventListener('click', closeMenu);
+document.getElementById('mobileMenu').addEventListener('click', function(e) {
+  if (e.target === this) closeMenu();
+});
+
+/* Nav scroll — cross-page aware */
+function scrollToSection(id) {
+  const isHome = ['/', '/index.html', 'index.html'].some(p =>
+    window.location.pathname.endsWith(p) || window.location.pathname === p);
+  if (!isHome) { window.location.href = `index.html#${id}`; return; }
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({ behavior: 'smooth' });
+}
+
+/* ============================================================
+   CONTACT
+   ============================================================ */
+function toggleTag(el) { el.classList.toggle('selected'); }
+function submitForm() {
+  alert('Form submitted! (Connect to your backend or Formspree to handle submissions.)');
+}
+</script>
+
+</body>
+</html>
